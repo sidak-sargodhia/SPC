@@ -1,0 +1,16 @@
+#remember to use ; every time
+#remember to end with return 0;
+#never use char main and intmain in one file , you'll get error for redefinition of main
+#include <stdio.h>
+int main () { is constant for all programs
+    return 0;
+}
+
+####DOUBTSSS
+#Hexadecimal, octal and signed, unsigned integers 
+#why does this program run?- 
+#include <stdio.h>
+char main () { 
+    printf("%c", 'A');
+    return 0;
+}

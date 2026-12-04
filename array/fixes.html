@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Position Demonstration</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f1f5f9;
+}
+
+h1 {
+    text-align: center;
+    background: #172554;
+    color: white;
+    padding: 25px;
+}
+
+.section {
+    background: white;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #172554;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* COMMON BOX */
+.box {
+    width: 170px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* 1. RELATIVE POSITION */
+
+.relative-area {
+    height: 250px;
+    background: #dbeafe;
+    border: 3px dashed blue;
+    padding: 15px;
+}
+
+.relative-original {
+    background: #94a3b8;
+}
+
+.relative {
+    position: relative;
+    left: 100px;
+    top: -40px;
+    background: #16a34a;
+}
+
+/* 2. ABSOLUTE POSITION */
+
+.absolute-parent {
+    position: relative;
+    height: 280px;
+    background: #fee2e2;
+    border: 3px solid red;
+    padding: 10px;
+}
+
+.absolute {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    background: #dc2626;
+}
+
+/* 3. STICKY POSITION */
+
+.sticky-container {
+    height: 400px;
+    overflow-y: auto;
+    border: 3px solid #ea580c;
+    background: #fff7ed;
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 65px;
+    background: #ea580c;
+    z-index: 10;
+}
+
+.content {
+    height: 700px;
+    padding: 20px;
+}
+
+.content-box {
+    background: #64748b;
+    margin: 30px 0;
+    height: 70px;
+    width: 100%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>CSS POSITION PROPERTIES</h1>
+
+
+<!-- RELATIVE -->
+
+<div class="section">
+
+<h2>1. RELATIVE POSITION</h2>
+
+<p>
+The box moves from its original position.
+Its original space remains reserved.
+Here, the green box moves 100px right and 40px up.
+</p>
+
+<div class="relative-area">
+
+    <div class="box relative-original">
+        ORIGINAL POSITION
+    </div>
+
+    <div class="box relative">
+        RELATIVE BOX
+    </div>
+
+</div>
+
+</div>
+
+
+<!-- ABSOLUTE -->
+
+<div class="section">
+
+<h2>2. ABSOLUTE POSITION</h2>
+
+<p>
+The red box is positioned relative to its parent container.
+It is placed 20px from the right and 20px from the bottom.
+Its original space is removed from normal document flow.
+</p>
+
+<div class="absolute-parent">
+
+    <h3>Parent Container</h3>
+
+    <p>position: relative;</p>
+
+    <div class="box absolute">
+        ABSOLUTE BOX
+    </div>
+
+</div>
+
+</div>
+
+
+<!-- STICKY -->
+
+<div class="section">
+
+<h2>3. STICKY POSITION</h2>
+
+<p>
+Scroll inside the box below.
+The orange box sticks to the top of this scrolling container.
+</p>
+
+<div class="sticky-container">
+
+    <div class="box sticky">
+        STICKY BOX
+    </div>
+
+    <div class="content">
+
+        <h3>Scroll Down</h3>
+
+        <div class="content-box">
+            CONTENT BOX 1
+        </div>
+
+        <div class="content-box">
+            CONTENT BOX 2
+        </div>
+
+        <div class="content-box">
+            CONTENT BOX 3
+        </div>
+
+        <div class="content-box">
+            CONTENT BOX 4
+        </div>
+
+        <div class="content-box">
+            CONTENT BOX 5
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
